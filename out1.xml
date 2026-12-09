@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="timeout">
+    <number>3.0e1</number>
+  </constant>
+  <constant name="max_conn">
+    <number>1e3</number>
+  </constant>
+  <constant name="ports">
+    <array>
+      <number>8.0e1</number>
+      <number>4.43e2</number>
+    </array>
+  </constant>
+  <constant name="server">
+    <table>
+      <entry name="connections">
+        <number>1e3</number>
+      </entry>
+      <entry name="timeouts">
+        <array>
+          <number>3.0e1</number>
+          <number>6.0e1</number>
+        </array>
+      </entry>
+      <entry name="listen">
+        <array>
+          <number>8.0e1</number>
+          <number>4.43e2</number>
+        </array>
+      </entry>
+      <entry name="tls">
+        <table>
+          <entry name="enabled">
+            <number>1e0</number>
+          </entry>
+          <entry name="version">
+            <number>1.3e0</number>
+          </entry>
+        </table>
+      </entry>
+    </table>
+  </constant>
+</config>

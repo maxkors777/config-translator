@@ -1,58 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
-  <constant name="gravity">
-    <number>-9.81e0</number>
-  </constant>
-  <constant name="start_hp">
-    <number>1.0e2</number>
-  </constant>
-  <constant name="player">
+  <table>
+    <entry name="hp">
+      <number>1.0e2</number>
+    </entry>
+    <entry name="speed">
+      <number>5.5e0</number>
+    </entry>
+    <entry name="inventory">
+      <array>
+        <number>1e0</number>
+        <number>2e0</number>
+        <number>3e0</number>
+      </array>
+    </entry>
+  </table>
+  <array>
     <table>
-      <entry name="hp">
-        <number>1.0e2</number>
+      <entry name="id">
+        <number>1e0</number>
       </entry>
-      <entry name="speed">
-        <number>5.5e0</number>
+      <entry name="gravity">
+        <number>-9.81e0</number>
       </entry>
-      <entry name="inventory">
+      <entry name="enemies">
         <array>
-          <number>1e0</number>
-          <number>2e0</number>
           <number>3e0</number>
+          <number>5e0</number>
         </array>
       </entry>
     </table>
-  </constant>
-  <constant name="levels">
-    <array>
-      <table>
-        <entry name="id">
-          <number>1e0</number>
-        </entry>
-        <entry name="gravity">
-          <number>-9.81e0</number>
-        </entry>
-        <entry name="enemies">
-          <array>
-            <number>3e0</number>
-            <number>5e0</number>
-          </array>
-        </entry>
-      </table>
-      <table>
-        <entry name="id">
-          <number>2e0</number>
-        </entry>
-        <entry name="gravity">
-          <number>-1.6e0</number>
-        </entry>
-        <entry name="enemies">
-          <array>
-            <number>8e0</number>
-            <number>1.2e1</number>
-          </array>
-        </entry>
-      </table>
-    </array>
-  </constant>
+    <table>
+      <entry name="id">
+        <number>2e0</number>
+      </entry>
+      <entry name="gravity">
+        <number>-1.6e0</number>
+      </entry>
+      <entry name="enemies">
+        <array>
+          <number>8e0</number>
+          <number>1.2e1</number>
+        </array>
+      </entry>
+    </table>
+  </array>
 </config>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="a">
+    <number>5e0</number>
+  </constant>
+  <constant name="t">
+    <table>
+      <entry name="x">
+        <array>
+          <number>5e0</number>
+          <table>
+            <entry name="y">
+              <number>5e0</number>
+            </entry>
+          </table>
+        </array>
+      </entry>
+    </table>
+  </constant>
+</config>

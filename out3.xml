@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="planck">
+    <number>6.626e-34</number>
+  </constant>
+  <constant name="light_speed">
+    <number>2.998e8</number>
+  </constant>
+  <constant name="sample_times">
+    <array>
+      <number>0.0e0</number>
+      <number>1.5e0</number>
+      <number>3.0e0</number>
+      <number>6.0e0</number>
+    </array>
+  </constant>
+  <constant name="experiment">
+    <table>
+      <entry name="constants">
+        <table>
+          <entry name="h">
+            <number>6.626e-34</number>
+          </entry>
+          <entry name="c">
+            <number>2.998e8</number>
+          </entry>
+        </table>
+      </entry>
+      <entry name="measurements">
+        <table>
+          <entry name="times">
+            <array>
+              <number>0.0e0</number>
+              <number>1.5e0</number>
+              <number>3.0e0</number>
+              <number>6.0e0</number>
+            </array>
+          </entry>
+          <entry name="temperature">
+            <array>
+              <number>+2.9815e2</number>
+              <number>+3.0015e2</number>
+            </array>
+          </entry>
+        </table>
+      </entry>
+      <entry name="error_margin">
+        <number>1e-3</number>
+      </entry>
+    </table>
+  </constant>
+</config>
